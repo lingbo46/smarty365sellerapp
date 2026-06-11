@@ -1,0 +1,42 @@
+# macOS / editor
+.DS_Store
+.idea/
+*.iml
+
+# Local toolchains and caches bundled in this workspace
+.claude/
+.config/
+.home/
+.pub-cache/
+.sdks/
+prototype/
+
+# Flutter / Dart generated output
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub/
+**/build/
+**/coverage/
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/.last_build_id
+
+# Android generated/local output
+**/.gradle/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/**/key.properties
+**/*.keystore
+**/*.jks
+
+# Keep the shareable prototype archive, not the expanded copy
+dist/prototype_web/
+
+# Logs and temporary files
+*.log
+*.tmp

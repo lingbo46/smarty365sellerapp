@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+FLUTTER_DIR="${PROJECT_DIR}/.sdks/flutter"
+
+export HOME="${PROJECT_DIR}/.home"
+export XDG_CONFIG_HOME="${PROJECT_DIR}/.config"
+export PUB_CACHE="${PROJECT_DIR}/.pub-cache"
+export ANDROID_HOME="/Users/lingbo/Library/Android/sdk"
+export ANDROID_SDK_ROOT="${ANDROID_HOME}"
+export PATH="${FLUTTER_DIR}/bin/cache/dart-sdk/bin:${FLUTTER_DIR}/bin:${PATH}"
+
+mkdir -p "${HOME}" "${XDG_CONFIG_HOME}" "${PUB_CACHE}"
+
+exec "${FLUTTER_DIR}/bin/cache/dart-sdk/bin/dart" "$@"
